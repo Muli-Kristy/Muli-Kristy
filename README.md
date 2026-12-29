@@ -1,5 +1,4 @@
-# Muli-Kristy
-# Hi, I'm Kristy 👋
+# Hi, I'm Muli-Kristy 👋
 
 ### Biostatistics Graduate | Research | Statistical & Spatial Data Analysis
 
